@@ -9,7 +9,7 @@
         <Nullable>enable</Nullable>
 
         <!-- The OblivionMP SDK packages every project builds against -->
-        <OblivionSdkVersion>1.3.2</OblivionSdkVersion>
+        <OblivionSdkVersion>1.4.0</OblivionSdkVersion>
     </PropertyGroup>
 
 </Project>
