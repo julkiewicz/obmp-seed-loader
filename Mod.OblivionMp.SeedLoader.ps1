@@ -13,6 +13,6 @@
         "OblivionMp.SnapshotLoader.Serverside/bin/$Configuration/net10.0/OblivionMp.SnapshotLoader.Serverside.pdb"
     )
     Optional         = $true
-    # The seed. Not in git: oblivion-mod's scripts/FetchSeed.ps1 downloads it into this folder.
+    # The seed, OblivionMp.SnapshotLoader.Serverside/seed/seed.zip in Git LFS (oblivion-mod's docs/build.md, 2026-10-15-seed).
     Content          = "OblivionMp.SnapshotLoader.Serverside/seed"
 }
